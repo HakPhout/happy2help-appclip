@@ -1,0 +1,9 @@
+bash
+
+cd /chemin/vers/MonAppClip
+git init
+git add .
+git commit -m "Add .well-known for App Clip"
+git branch -M main
+git remote add origin https://github.com/HakPhout/MonAppClip.git
+git push -u origin main
